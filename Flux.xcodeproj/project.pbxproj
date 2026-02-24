@@ -1,0 +1,394 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D528031B07923063341514E /* AzureWhisperTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E577496D1018267629F40E /* AzureWhisperTranscriber.swift */; };
+		200186188A96774F90ACD1C7 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2629BF43205CD4E15DECA88 /* StatusBarController.swift */; };
+		20030A83CF0A668CC265BFC8 /* PasteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C84A70AE60BACD40FB8A56F /* PasteService.swift */; };
+		230CF2E6B30F461371CABA38 /* TranscriberFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D549C215824645B42B7EA88 /* TranscriberFactory.swift */; };
+		325EC42675526379CA8445AA /* GeminiTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497C0C1F1A5D66B9C5E1B0EE /* GeminiTranscriber.swift */; };
+		574B2AF1A57DB4C5C6C08539 /* RecorderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5423E984D7589E5584D8363F /* RecorderService.swift */; };
+		591316A9E2AE1C6356DE9306 /* FluxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1DBE7C445FDA20CC71FA185 /* FluxApp.swift */; };
+		66AF40027A4E3516C030FE4B /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA2DC608C309DA761F57577E /* KeychainService.swift */; };
+		6941CA0B172AF19B8756F29B /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB475F74BD548B250282CD02 /* Models.swift */; };
+		69FB9F336D9E896B84EDA16F /* AccessibilityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C8E89326D2CB5AD0D2D37D /* AccessibilityService.swift */; };
+		75FADCB354B4CD2904ABCBF8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43E9D08DDEB7A26A77CF3745 /* Assets.xcassets */; };
+		ADD47F865F1887F4A5DD1FE8 /* FluxCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07714D55A69B5BCBEE482069 /* FluxCoordinator.swift */; };
+		B3A3583F1CD0682CC51FBE8B /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893077A6494A50E5C28E531A /* GlobalHotKeyManager.swift */; };
+		B6A2D2DE7923D89D11045FD0 /* Transcriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 637CE80636B5A5048461CCB8 /* Transcriber.swift */; };
+		C56F7D409C1154331134E3B4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFFC2062C253E8C66C49278 /* SettingsView.swift */; };
+		CAF9864485F096C0B9288481 /* AppContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78C66F35785D327A5EDB08C /* AppContext.swift */; };
+		E3F1B2E551DF882117E856A6 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2746EEC7B98021FA9D2B501 /* NotificationService.swift */; };
+		E892112C45D5F869F723DEEC /* ClipboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58F89F7DBE806F5843A42F0 /* ClipboardService.swift */; };
+		F2B3774D7CDF114144973B50 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D424FE6B079A68CEC828AC38 /* AppDelegate.swift */; };
+		FB8F515D604764B62FF59873 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0958AFD0999C9F75FEF639FF /* SettingsStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07714D55A69B5BCBEE482069 /* FluxCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FluxCoordinator.swift; sourceTree = "<group>"; };
+		07C8E89326D2CB5AD0D2D37D /* AccessibilityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityService.swift; sourceTree = "<group>"; };
+		0958AFD0999C9F75FEF639FF /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		0DFFC2062C253E8C66C49278 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		43E9D08DDEB7A26A77CF3745 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		497C0C1F1A5D66B9C5E1B0EE /* GeminiTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiTranscriber.swift; sourceTree = "<group>"; };
+		5423E984D7589E5584D8363F /* RecorderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderService.swift; sourceTree = "<group>"; };
+		637CE80636B5A5048461CCB8 /* Transcriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transcriber.swift; sourceTree = "<group>"; };
+		7D549C215824645B42B7EA88 /* TranscriberFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriberFactory.swift; sourceTree = "<group>"; };
+		893077A6494A50E5C28E531A /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		8C84A70AE60BACD40FB8A56F /* PasteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteService.swift; sourceTree = "<group>"; };
+		A1DBE7C445FDA20CC71FA185 /* FluxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FluxApp.swift; sourceTree = "<group>"; };
+		A9A63E0997168E7E98123F37 /* Flux.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flux.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB475F74BD548B250282CD02 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B58F89F7DBE806F5843A42F0 /* ClipboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardService.swift; sourceTree = "<group>"; };
+		B7E577496D1018267629F40E /* AzureWhisperTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AzureWhisperTranscriber.swift; sourceTree = "<group>"; };
+		BA2DC608C309DA761F57577E /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		D2746EEC7B98021FA9D2B501 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		D424FE6B079A68CEC828AC38 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F2629BF43205CD4E15DECA88 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		F78C66F35785D327A5EDB08C /* AppContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContext.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		82BD3A3FF693EDC34F8843D4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				07C8E89326D2CB5AD0D2D37D /* AccessibilityService.swift */,
+				F78C66F35785D327A5EDB08C /* AppContext.swift */,
+				D424FE6B079A68CEC828AC38 /* AppDelegate.swift */,
+				B7E577496D1018267629F40E /* AzureWhisperTranscriber.swift */,
+				B58F89F7DBE806F5843A42F0 /* ClipboardService.swift */,
+				A1DBE7C445FDA20CC71FA185 /* FluxApp.swift */,
+				07714D55A69B5BCBEE482069 /* FluxCoordinator.swift */,
+				497C0C1F1A5D66B9C5E1B0EE /* GeminiTranscriber.swift */,
+				893077A6494A50E5C28E531A /* GlobalHotKeyManager.swift */,
+				BA2DC608C309DA761F57577E /* KeychainService.swift */,
+				AB475F74BD548B250282CD02 /* Models.swift */,
+				D2746EEC7B98021FA9D2B501 /* NotificationService.swift */,
+				8C84A70AE60BACD40FB8A56F /* PasteService.swift */,
+				5423E984D7589E5584D8363F /* RecorderService.swift */,
+				0958AFD0999C9F75FEF639FF /* SettingsStore.swift */,
+				0DFFC2062C253E8C66C49278 /* SettingsView.swift */,
+				F2629BF43205CD4E15DECA88 /* StatusBarController.swift */,
+				637CE80636B5A5048461CCB8 /* Transcriber.swift */,
+				7D549C215824645B42B7EA88 /* TranscriberFactory.swift */,
+			);
+			name = Sources;
+			path = Flux/Sources;
+			sourceTree = "<group>";
+		};
+		98229E8B9C67B31B38D148DF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A9A63E0997168E7E98123F37 /* Flux.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D738A9BE4F57082B48DD3436 = {
+			isa = PBXGroup;
+			children = (
+				F6E519F328E47FF5E3887039 /* Resources */,
+				82BD3A3FF693EDC34F8843D4 /* Sources */,
+				98229E8B9C67B31B38D148DF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F6E519F328E47FF5E3887039 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				43E9D08DDEB7A26A77CF3745 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = Flux/Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BDCE4BBF57E92D65919D76D1 /* Flux */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14038FBA6EE772384DA86999 /* Build configuration list for PBXNativeTarget "Flux" */;
+			buildPhases = (
+				6857053ADE8AD7C3A4F1673A /* Sources */,
+				F6ABDEF05635A049EF29CBE2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Flux;
+			packageProductDependencies = (
+			);
+			productName = Flux;
+			productReference = A9A63E0997168E7E98123F37 /* Flux.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		85D77F3E14B8B0F60BF02713 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BDCE4BBF57E92D65919D76D1 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 42E3E344BB0B79CF694534A7 /* Build configuration list for PBXProject "Flux" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D738A9BE4F57082B48DD3436;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDCE4BBF57E92D65919D76D1 /* Flux */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6ABDEF05635A049EF29CBE2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75FADCB354B4CD2904ABCBF8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6857053ADE8AD7C3A4F1673A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69FB9F336D9E896B84EDA16F /* AccessibilityService.swift in Sources */,
+				CAF9864485F096C0B9288481 /* AppContext.swift in Sources */,
+				F2B3774D7CDF114144973B50 /* AppDelegate.swift in Sources */,
+				1D528031B07923063341514E /* AzureWhisperTranscriber.swift in Sources */,
+				E892112C45D5F869F723DEEC /* ClipboardService.swift in Sources */,
+				591316A9E2AE1C6356DE9306 /* FluxApp.swift in Sources */,
+				ADD47F865F1887F4A5DD1FE8 /* FluxCoordinator.swift in Sources */,
+				325EC42675526379CA8445AA /* GeminiTranscriber.swift in Sources */,
+				B3A3583F1CD0682CC51FBE8B /* GlobalHotKeyManager.swift in Sources */,
+				66AF40027A4E3516C030FE4B /* KeychainService.swift in Sources */,
+				6941CA0B172AF19B8756F29B /* Models.swift in Sources */,
+				E3F1B2E551DF882117E856A6 /* NotificationService.swift in Sources */,
+				20030A83CF0A668CC265BFC8 /* PasteService.swift in Sources */,
+				574B2AF1A57DB4C5C6C08539 /* RecorderService.swift in Sources */,
+				FB8F515D604764B62FF59873 /* SettingsStore.swift in Sources */,
+				C56F7D409C1154331134E3B4 /* SettingsView.swift in Sources */,
+				200186188A96774F90ACD1C7 /* StatusBarController.swift in Sources */,
+				B6A2D2DE7923D89D11045FD0 /* Transcriber.swift in Sources */,
+				230CF2E6B30F461371CABA38 /* TranscriberFactory.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		368481D6BE1394520DD7D0C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Flux/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chaspy.flux;
+				PRODUCT_NAME = Flux;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.1;
+			};
+			name = Debug;
+		};
+		68F458BEFC6530CEF5856EF3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DE4E462B78220C0F36AEA250 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E0C540918C86088525F4106F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Flux/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chaspy.flux;
+				PRODUCT_NAME = Flux;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14038FBA6EE772384DA86999 /* Build configuration list for PBXNativeTarget "Flux" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				368481D6BE1394520DD7D0C0 /* Debug */,
+				E0C540918C86088525F4106F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		42E3E344BB0B79CF694534A7 /* Build configuration list for PBXProject "Flux" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE4E462B78220C0F36AEA250 /* Debug */,
+				68F458BEFC6530CEF5856EF3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 85D77F3E14B8B0F60BF02713 /* Project object */;
+}

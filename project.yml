@@ -1,0 +1,35 @@
+name: Flux
+options:
+  minimumXcodeGenVersion: 2.44.0
+schemes:
+  Flux:
+    build:
+      targets:
+        Flux: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+targets:
+  Flux:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Flux/Sources
+      - path: Flux/Resources
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.chaspy.flux
+        PRODUCT_NAME: Flux
+        SWIFT_VERSION: 5.10
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Flux/Resources/Info.plist
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_STRICT_CONCURRENCY: complete
